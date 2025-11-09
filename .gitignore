@@ -1,0 +1,10 @@
+# Rust builds
+/target
+# This file contains environment-specific configuration like linker settings
+.cargo/config.toml
+.idea/.gitignore
+.idea/runConfigurations/Run_Native_Debug.xml
+.idea/runConfigurations/Run_Native_dev.xml
+.idea/runConfigurations/Run_Native_release.xml
+.idea/runConfigurations/Run_Web_dev.xml
+.idea/runConfigurations/Run_Web_release.xml
