@@ -57,7 +57,7 @@ fn settings_grid() -> impl Bundle {
             ),
             global_volume_widget(),
             (
-                widget::label("Fullscreen"),
+                widget::label("Fullscreen 2"),
                 Node {
                     justify_self: JustifySelf::End,
                     ..default()
